@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="fr" class="max-w-full overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skin Society - Institut de Beauté et Bien-être à Abidjan</title>
+    <meta name="description" content="Skin Society, institut de beauté et bien-être à Abidjan : soins esthétiques, cryothérapie, massages, épilation laser, ongles, technologies innovantes. Réservez votre séance !">
+    <meta name="keywords" content="institut beauté, Abidjan, soins esthétiques, cryothérapie, massage, épilation laser, onglerie, bien-être, skin society, cocody, spa, beauté, femmes, hommes, soins visage, soins corps, innovation, bien-être Abidjan">
+    <meta property="og:title" content="Skin Society - Institut de Beauté et Bien-être à Abidjan">
+    <meta property="og:description" content="Skin Society, institut de beauté et bien-être à Abidjan : soins esthétiques, cryothérapie, massages, épilation laser, ongles, technologies innovantes. Réservez votre séance !">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://skinsociety.ci/">
+    <meta property="og:image" content="https://skinsociety.ci/img/logo.jpg">
+    <link rel="icon" type="image/png" href="img/logo.jpg">
+    <link rel="apple-touch-icon" href="img/logo.jpg">
+    <link rel="shortcut icon" href="img/logo.jpg">
+    <link rel="stylesheet" href="skin-society.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-pattern {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('img/font aceuil.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card {
+            background: linear-gradient(145deg, #ffffff, #f5f5f5);
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .gold-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+        }
+
+        /* Premium FAQ Animations */
+        .faq-answer {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            opacity: 0;
+            transform: translateY(-10px);
+            max-height: 0;
+        }
+
+        .faq-answer:not(.hidden) {
+            opacity: 1;
+            transform: translateY(0);
+            max-height: 500px;
+        }
+
+        .faq-icon.rotate-180 {
+            transform: rotate(180deg);
+        }
+
+        /* Aspect ratio helper */
+        .aspect-w-16 { position: relative; width: 100%; padding-bottom: 56.25%; }
+        .aspect-w-16 iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+        /* Modal animation */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body class="bg-cream text-charcoal overflow-x-hidden">
+    <!-- Chat contextuel Skin Society -->
+    <script>
+        window.addEventListener('DOMContentLoaded', function() {
+            // Crée le bouton flottant
+            var chatBtn = document.createElement('button');
+            chatBtn.id = 'skin-society-chat-btn';
+            chatBtn.innerHTML = '💬 Chat';
+            chatBtn.style.position = 'fixed';
+            chatBtn.style.bottom = '30px';
+            chatBtn.style.right = '30px';
+            chatBtn.style.background = '#D4AF37';
+            chatBtn.style.color = '#fff';
+            chatBtn.style.border = 'none';
+            chatBtn.style.borderRadius = '50px';
+            chatBtn.style.padding = '16px 28px';
+            chatBtn.style.fontWeight = 'bold';
+            chatBtn.style.fontSize = '1.1rem';
+            chatBtn.style.boxShadow = '0 4px 24px rgba(0,0,0,0.18)';
+            chatBtn.style.zIndex = '9999';
+            chatBtn.style.cursor = 'pointer';
+            chatBtn.style.transition = 'background 0.2s';
+            chatBtn.onmouseenter = function(){ chatBtn.style.background = '#bfa12e'; };
+            chatBtn.onmouseleave = function(){ chatBtn.style.background = '#D4AF37'; };
+            document.body.appendChild(chatBtn);
+
+            function openChat() {
+                if (!document.getElementById('skin-society-chat')) {
+                    var chatBox = document.createElement('div');
+                    chatBox.id = 'skin-society-chat';
+                    chatBox.style.position = 'fixed';
+                    chatBox.style.bottom = '30px';
+                    chatBox.style.right = '30px';
+                    chatBox.style.width = '340px';
+                    chatBox.style.maxWidth = '95vw';
+                    chatBox.style.height = '420px';
+                    chatBox.style.background = '#fff';
+                    chatBox.style.borderRadius = '16px';
+                    chatBox.style.boxShadow = '0 4px 24px rgba(0,0,0,0.18)';
+                    chatBox.style.zIndex = '10000';
+                    chatBox.style.display = 'flex';
+                    chatBox.style.flexDirection = 'column';
+                    chatBox.innerHTML = `
+                        <div style="background:#D4AF37;color:#fff;padding:16px 20px;border-radius:16px 16px 0 0;font-weight:bold;font-size:1.1rem;display:flex;align-items:center;justify-content:space-between;">
+                            <span>💬 Besoin d'aide ?</span>
+                            <button id="skin-society-chat-close" style="background:none;border:none;color:#fff;font-size:1.3rem;cursor:pointer;">&times;</button>
+                        </div>
+                        <div id="skin-society-chat-messages" style="flex:1;overflow-y:auto;padding:16px;font-size:1rem;">
+                            <div style='margin-bottom:12px;color:#333;'>Bonjour et bienvenue chez Skin Society ! 👋<br>Posez-moi toutes vos questions sur nos soins, nos horaires, la prise de rendez-vous, ou tout autre sujet. Je suis là pour vous aider !</div>
+                        </div>
+                        <form id="skin-society-chat-form" style="display:flex;padding:10px 12px;border-top:1px solid #eee;gap:8px;">
+                            <input id="skin-society-chat-input" type="text" placeholder="Écrivez votre question..." style="flex:1;padding:8px 12px;border-radius:8px;border:1px solid #ccc;outline:none;" autocomplete="off" />
+                            <button type="submit" style="background:#D4AF37;color:#fff;border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-weight:bold;">Envoyer</button>
+                        </form>
+                    `;
+                    document.body.appendChild(chatBox);
+                    setTimeout(()=>{
+                        document.getElementById('skin-society-chat-input').focus();
+                    }, 300);
+                    document.getElementById('skin-society-chat-form').onsubmit = function(e) {
+                        e.preventDefault();
+                        var input = document.getElementById('skin-society-chat-input');
+                        var msg = input.value.trim();
+                        if(msg) {
+                            var messages = document.getElementById('skin-society-chat-messages');
+                            messages.innerHTML += `<div style='margin-bottom:8px;text-align:right;color:#D4AF37;'><b>Vous :</b> ${msg}</div>`;
+                            var reponse = '';
+                            if(/horaire|ouverture|fermeture|heures/i.test(msg)) {
+                                reponse = "Nos horaires : lundi-samedi 9h-19h. Dimanche fermé.";
+                            } else if(/prix|tarif|combien|coût/i.test(msg)) {
+                                reponse = "Pour connaître nos tarifs, consultez la section Services ou demandez un soin précis !";
+                            } else if(/rendez[- ]?vous|rdv|réserver/i.test(msg)) {
+                                reponse = "Vous pouvez réserver via le bouton 'Réserver' en haut du site ou en nous contactant directement ici.";
+                            } else if(/adresse|où|localisation|situer/i.test(msg)) {
+                                reponse = "Nous sommes à Cocody Rond Point Ado, route CDCI, Abidjan.";
+                            } else if(/soin|massage|cryothérapie|épilation|visage|corps/i.test(msg)) {
+                                reponse = "Nous proposons des soins esthétiques, cryothérapie, massages, épilation, et plus encore ! Demandez un soin précis pour plus d'infos.";
+                            } else if(/merci|thanks|super|cool/i.test(msg)) {
+                                reponse = "Avec plaisir ! 😊";
+                            } else {
+                                reponse = "Merci pour votre question ! Nous vous répondrons rapidement ou contactez-nous au 01 23 45 67 89.";
+                            }
+                            messages.innerHTML += `<div style='margin-bottom:12px;color:#333;'><b>Skin Society :</b> ${reponse}</div>`;
+                            messages.scrollTop = messages.scrollHeight;
+                            input.value = '';
+                        }
+                    };
+                    document.getElementById('skin-society-chat-close').onclick = function() {
+                        chatBox.remove();
+                        chatBtn.style.display = 'block';
+                    };
+                }
+            }
+            chatBtn.onclick = function() {
+                openChat();
+                chatBtn.style.display = 'none';
+            };
+        });
+    </script>
+</head>
+<body class="bg-cream text-charcoal">
+        <!-- Navigation -->
+
+        <header class="w-full bg-white/90 shadow-xl z-50 sticky top-0 rounded-b-2xl backdrop-blur-md" style="box-shadow: 0 4px 24px rgba(180,140,90,0.10);">
+              <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-3 rounded-b-2xl relative min-h-[56px] flex items-center">
+                <a href="#accueil" class="flex items-center gap-2 text-2xl font-bold text-gold tracking-wide">
+                    <img src="img/logo.jpg" alt="Logo Skin Society" class="h-10 w-10 rounded-full object-cover border border-gold shadow-sm" />
+                    Skin Society
+                </a>
+                <!-- Menu desktop -->
+                <ul class="flex-1 flex justify-center gap-8 text-base font-medium hidden md:flex">
+                    <li><a href="#accueil" class="hover:text-gold transition-colors">Accueil</a></li>
+                    <li><a href="#about" class="hover:text-gold transition-colors">À propos</a></li>
+                    <li><a href="#services" class="hover:text-gold transition-colors">Services</a></li>
+                    <li><a href="#faq" class="hover:text-gold transition-colors">FAQ</a></li>
+                    <li><a href="#contact" class="hover:text-gold transition-colors">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn-reserver-main px-5 py-2 rounded-full font-semibold shadow transition-all hidden md:inline-block">Réserver</a>
+                <!-- Burger button mobile -->
+                <button id="burger-btn" class="md:hidden flex items-center justify-center w-10 h-10 rounded-full border border-gold text-gold ml-2 focus:outline-none" aria-label="Ouvrir le menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16" /></svg>
+                </button>
+                <!-- Menu mobile latéral -->
+
+            </nav>
+        </header>
+
+    <!-- Hero Section -->
+        <section id="accueil" class="hero-pattern min-h-screen flex items-center pt-20">
+            <div class="mx-auto px-6 text-center text-white max-w-2xl bg-white/90 rounded-3xl shadow-2xl backdrop-blur-md border border-gold/30" style="box-shadow: 0 8px 32px rgba(180,140,90,0.13); margin-top: 32px; margin-bottom: 32px;">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 text-gold drop-shadow">Votre oasis beauté à Abidjan ✨</h1>
+                <p class="text-xl md:text-2xl mb-10 text-charcoal">Soins esthétiques, cryothérapie et massages</p>
+                <a href="#contact" class="btn-reserver-main px-10 py-4 rounded-full text-lg font-bold shadow-lg transition-all duration-200 inline-block">Réservez votre séance</a>
+            </div>
+        </section>
+
+    <!-- Bandeau chiffres clés Skin Society -->
+    <section class="w-full bg-white py-10 border-y border-gold/20" data-aos="fade-up">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 px-6">
+            <div class="flex-1 flex flex-col items-center text-center">
+                <div class="text-4xl md:text-5xl font-extrabold text-gold animate-pulse">+5</div>
+                <div class="text-charcoal text-lg font-medium mt-2">Années d'expérience</div>
+            </div>
+            <div class="hidden md:block w-px h-16 bg-gold/20"></div>
+            <div class="flex-1 flex flex-col items-center text-center">
+                <div class="text-4xl md:text-5xl font-extrabold text-gold animate-pulse">1000+</div>
+                <div class="text-charcoal text-lg font-medium mt-2">Clients satisfaits</div>
+            </div>
+            <div class="hidden md:block w-px h-16 bg-gold/20"></div>
+            <div class="flex-1 flex flex-col items-center text-center">
+                <div class="text-4xl md:text-5xl font-extrabold text-gold animate-pulse">15</div>
+                <div class="text-charcoal text-lg font-medium mt-2">Soins & services</div>
+            </div>
+            <div class="hidden md:block w-px h-16 bg-gold/20"></div>
+            <div class="flex-1 flex flex-col items-center text-center">
+                <div class="text-4xl md:text-5xl font-extrabold text-gold animate-pulse">100%</div>
+                <div class="text-charcoal text-lg font-medium mt-2">Bien-être garanti</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-sand">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Notre Mission</h2>
+                    <div class="gold-divider w-24 mb-6"></div>
+                    <p class="mb-4">Skin Society est bien plus qu'un institut de beauté. C'est un havre de paix dédié à votre bien-être, où l'excellence du service rencontre l'expertise professionnelle.</p>
+                    <p class="mb-4">Notre mission est de vous offrir des soins de qualité supérieure qui renforcent votre confiance et mettent en valeur votre beauté naturelle.</p>
+                    <p class="mb-8">Situé au cœur de Cocody, Rond Point Ado, notre institut vous accueille dans un cadre élégant et raffiné, conçu pour votre détente absolue.</p>
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-gold text-white p-3 rounded-full">
+                            <i data-feather="map-pin"></i>
+                        </div>
+                        <p>Cocody Rond Point Ado, route CDCI, Abidjan</p>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="rounded-lg overflow-hidden shadow-xl">
+                    <img src="img/image1.jpg" alt="Intérieur Skin Society, salle de soins esthétique à Abidjan" class="w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Présentation de l'entreprise -->
+    <section id="presentation" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Présentation de Skin Society</h2>
+                <div class="gold-divider w-24 mx-auto mb-6"></div>
+                <p class="text-lg mb-4">
+                    Skin Society est un institut de beauté et de bien-être situé à Abidjan, dédié à l’excellence et à l’innovation dans le domaine de l’esthétique. Notre équipe de professionnels passionnés vous accueille dans un cadre raffiné pour vous offrir des soins personnalisés, adaptés à vos besoins et à vos envies.
+                </p>
+                <p class="text-lg mb-4">
+                    Nous croyons que chaque personne mérite de se sentir belle et bien dans sa peau. C’est pourquoi nous proposons une large gamme de soins du visage, du corps, de la cryothérapie, des massages et bien plus encore, en utilisant des technologies de pointe et des produits haut de gamme.
+                </p>
+                <p class="text-lg">
+                    Faites confiance à Skin Society pour vivre une expérience unique, où votre bien-être et votre satisfaction sont notre priorité.
+                </p>
+            </div>
+            <!-- Ajout de chiffres clés et d'une photo -->
+            <div class="mt-12 flex flex-col md:flex-row items-center justify-center gap-12">
+                <div class="flex-1 flex flex-col items-center">
+                    <img src="img/image2.jpg" alt="Skin Society Institut, accueil et espace bien-être à Abidjan" class="rounded-xl shadow-lg w-full max-w-xs mb-6">
+                    <div class="grid grid-cols-2 gap-6 text-center">
+                        <div>
+                            <div class="text-3xl font-bold text-gold">+5</div>
+                            <div class="text-charcoal">Années d'expérience</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-gold">1000+</div>
+                            <div class="text-charcoal">Clients satisfaits</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-gold">15</div>
+                            <div class="text-charcoal">Soins & services</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-gold">100%</div>
+                            <div class="text-charcoal">Bien-être garanti</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-cream">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">Nos Services & Tarifs</h2>
+            <div class="gold-divider w-24 mx-auto mb-12"></div>
+            
+            <!-- Service Categories -->
+            <div class="grid md:grid-cols-4 gap-6 mb-16">
+                <button class="service-category-btn bg-white py-4 px-6 rounded-xl shadow-md text-center border-2 border-transparent hover:border-gold transition-all" data-category="skincare">
+                    <div class="text-3xl mb-2">🌸</div>
+                    <h3 class="font-semibold">Soins Esthétiques</h3>
+                </button>
+                
+                <button class="service-category-btn bg-white py-4 px-6 rounded-xl shadow-md text-center border-2 border-transparent hover:border-gold transition-all" data-category="onglerie">
+                    <div class="text-3xl mb-2">💅</div>
+                    <h3 class="font-semibold">Onglerie</h3>
+                </button>
+                
+                <button class="service-category-btn bg-white py-4 px-6 rounded-xl shadow-md text-center border-2 border-transparent hover:border-gold transition-all" data-category="massage">
+                    <div class="text-3xl mb-2">💆</div>
+                    <h3 class="font-semibold">Massages</h3>
+                </button>
+                
+                <button class="service-category-btn bg-white py-4 px-6 rounded-xl shadow-md text-center border-2 border-transparent hover:border-gold transition-all" data-category="machines">
+                    <div class="text-3xl mb-2">🧊</div>
+                    <h3 class="font-semibold">Machines</h3>
+                </button>
+                
+                <button class="service-category-btn bg-white py-4 px-6 rounded-xl shadow-md text-center border-2 border-transparent hover:border-gold transition-all" data-category="laser">
+                    <div class="text-3xl mb-2">🔥</div>
+                    <h3 class="font-semibold">Épilation Laser</h3>
+                </button>
+            </div>
+            
+            <!-- Modales pour chaque catégorie de service -->
+            <div id="modal-skincare" class="fixed inset-0 bg-black bg-opacity-60 z-50 hidden flex items-center justify-center">
+              <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full p-8 relative animate-fadeInUp">
+                                <button onclick="document.getElementById('modal-skincare').classList.add('hidden')" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-[#b7c9b7] text-white rounded-full text-lg shadow hover:bg-[#a3bfa3] transition-colors focus:outline-none" title="Fermer">
+                                    <span style="font-size:1.5em;line-height:1;">&times;</span>
+                                </button>
+                <h3 class="text-2xl font-bold mb-6 text-center">🌸 Soins Esthétiques / Skincare</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Skin Glow</span><span class="font-semibold text-gold">45 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Anti-âge</span><span class="font-semibold text-gold">55 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>HydraFacial</span><span class="font-semibold text-gold">50 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Oxygeno</span><span class="font-semibold text-gold">65 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Microneedling RF</span><span class="font-semibold text-gold">70 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Pink Traitement</span><span class="font-semibold text-gold">100 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>CO2 Carboxy Visage</span><span class="font-semibold text-gold">65 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Soin Acnénique</span><span class="font-semibold text-gold">65 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Microneedling classique</span><span class="font-semibold text-gold">60 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Skin Booster</span><span class="font-semibold text-gold">85 000 F CFA</span></div>
+                </div>
+              </div>
+            </div>
+            <div id="modal-onglerie" class="fixed inset-0 bg-black bg-opacity-60 z-50 hidden flex items-center justify-center">
+              <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full p-8 relative animate-fadeInUp">
+                                <button onclick="document.getElementById('modal-onglerie').classList.add('hidden')" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-[#b7c9b7] text-white rounded-full text-lg shadow hover:bg-[#a3bfa3] transition-colors focus:outline-none" title="Fermer">
+                                    <span style="font-size:1.5em;line-height:1;">&times;</span>
+                                </button>
+                <h3 class="text-2xl font-bold mb-6 text-center">💅 Onglerie</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Manicure</span><span class="font-semibold text-gold">7 500 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Pedicure</span><span class="font-semibold text-gold">7 500 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Nettoyage simple pieds/mains</span><span class="font-semibold text-gold">2 500 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Permanent simple</span><span class="font-semibold text-gold">10 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Chablon / Fibre / Capsule / Gel</span><span class="font-semibold text-gold">25 000 - 35 000 F CFA</span></div>
+                </div>
+              </div>
+            </div>
+            <div id="modal-massage" class="fixed inset-0 bg-black bg-opacity-60 z-50 hidden flex items-center justify-center">
+              <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full p-8 relative animate-fadeInUp">
+                                <button onclick="document.getElementById('modal-massage').classList.add('hidden')" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-[#b7c9b7] text-white rounded-full text-lg shadow hover:bg-[#a3bfa3] transition-colors focus:outline-none" title="Fermer">
+                                    <span style="font-size:1.5em;line-height:1;">&times;</span>
+                                </button>
+                <h3 class="text-2xl font-bold mb-6 text-center">💆 Massages (1h)</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Drainage lymphatique</span><span class="font-semibold text-gold">85 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Décontractant</span><span class="font-semibold text-gold">55 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Tonifiant</span><span class="font-semibold text-gold">65 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Relaxant</span><span class="font-semibold text-gold">50 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Circulatoire</span><span class="font-semibold text-gold">65 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Drainant</span><span class="font-semibold text-gold">50 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Gommage corps</span><span class="font-semibold text-gold">25 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Maderothérapie simple (1h30)</span><span class="font-semibold text-gold">70 000 F CFA</span></div>
+                </div>
+              </div>
+            </div>
+            <div id="modal-machines" class="fixed inset-0 bg-black bg-opacity-60 z-50 hidden flex items-center justify-center">
+              <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full p-8 relative animate-fadeInUp">
+                                <button onclick="document.getElementById('modal-machines').classList.add('hidden')" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-[#b7c9b7] text-white rounded-full text-lg shadow hover:bg-[#a3bfa3] transition-colors focus:outline-none" title="Fermer">
+                                    <span style="font-size:1.5em;line-height:1;">&times;</span>
+                                </button>
+                <h3 class="text-2xl font-bold mb-6 text-center">🧊 Machines & Innovation</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Cryolipolyse</span><span class="font-semibold text-gold">110 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>EMS</span><span class="font-semibold text-gold">85 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Velashape</span><span class="font-semibold text-gold">55 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Enveloppe chauffante</span><span class="font-semibold text-gold">40 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Japanese Head Spa</span><span class="font-semibold text-gold">55 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>CO2 Carboxy corps</span><span class="font-semibold text-gold">100 000 F CFA</span></div>
+                </div>
+              </div>
+            </div>
+            <div id="modal-laser" class="fixed inset-0 bg-black bg-opacity-60 z-50 hidden flex items-center justify-center">
+              <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full p-8 relative animate-fadeInUp" style="max-height:90vh;overflow-y:auto;">
+                                <button onclick="document.getElementById('modal-laser').classList.add('hidden')" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-[#b7c9b7] text-white rounded-full text-lg shadow hover:bg-[#a3bfa3] transition-colors focus:outline-none" title="Fermer">
+                                    <span style="font-size:1.5em;line-height:1;">&times;</span>
+                                </button>
+                <h3 class="text-2xl font-bold mb-6 text-center">🔥 Épilation Laser</h3>
+                <h4 class="text-xl font-semibold mb-4 text-gold">Corps & zones principales</h4>
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Corps complet</span><span class="font-semibold text-gold">130 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Jambes entières</span><span class="font-semibold text-gold">50 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Dos complet</span><span class="font-semibold text-gold">40 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Bras entier</span><span class="font-semibold text-gold">35 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Visage entier</span><span class="font-semibold text-gold">35 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Demi-jambes</span><span class="font-semibold text-gold">30 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Demi-bras</span><span class="font-semibold text-gold">30 000 F CFA</span></div>
+                </div>
+                <h4 class="text-xl font-semibold mb-4 text-gold">Zones ciblées</h4>
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Maillot classique</span><span class="font-semibold text-gold">30 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Maillot échancré</span><span class="font-semibold text-gold">35 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Maillot intégral</span><span class="font-semibold text-gold">50 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Ventre</span><span class="font-semibold text-gold">20 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Ligne ombilicale</span><span class="font-semibold text-gold">15 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Poitrine</span><span class="font-semibold text-gold">15 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Aisselles</span><span class="font-semibold text-gold">20 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Bas du dos</span><span class="font-semibold text-gold">30 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Cou</span><span class="font-semibold text-gold">10 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Moustache</span><span class="font-semibold text-gold">10 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Joues</span><span class="font-semibold text-gold">10 000 F CFA</span></div>
+                  <div class="flex justify-between items-center py-3 border-b border-sand"><span>Menton</span><span class="font-semibold text-gold">10 000 F CFA</span></div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="text-center mt-12 space-x-4" data-aos="fade-up">
+                <a href="#contact" class="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-opacity-90 transition-all inline-block">Réservez votre rendez-vous</a>
+                <a href="#contact" class="border border-gold text-gold px-8 py-3 rounded-full font-semibold hover:bg-gold hover:text-white transition-all inline-block">Contactez-nous</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials & FAQ Section -->
+    <section id="faq" class="py-20 bg-sage bg-opacity-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">Ils nous font confiance</h2>
+            <div class="gold-divider w-24 mx-auto mb-12"></div>
+            
+            <!-- Testimonials -->
+            <div class="grid md:grid-cols-2 gap-8 mb-16">
+                <div class="testimonial-card p-8 rounded-xl" data-aos="fade-right">
+                    <div class="flex items-center mb-4">
+                        <div class="text-gold text-2xl">★★★★★</div>
+                    </div>
+                    <p class="italic mb-6">"Une expérience exceptionnelle ! Le personnel est aux petits soins et les résultats sont au rendez-vous. Je recommande vivement Skin Society."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center text-white mr-4">
+                            <i data-feather="user"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold">Aïcha K.</p>
+                            <p class="text-sm">Cliente fidèle</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card p-8 rounded-xl" data-aos="fade-left">
+                    <div class="flex items-center mb-4">
+                        <div class="text-gold text-2xl">★★★★★</div>
+                    </div>
+                    <p class="italic mb-6">"J'ai testé la cryothérapie et je suis conquise ! Ma peau n'a jamais été aussi éclatante. Un institut professionnel avec des résultats impressionnants."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center text-white mr-4">
+                            <i data-feather="user"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold">Fatou D.</p>
+                            <p class="text-sm">Nouvelle cliente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- FAQ Premium Section -->
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 mt-16" data-aos="fade-up">Questions Fréquentes</h2>
+            <div class="gold-divider w-24 mx-auto mb-16"></div>
+            
+            <div class="max-w-4xl mx-auto" data-aos="fade-up">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gold border-opacity-20">
+                    <!-- FAQ Item 1 -->
+                    <div class="border-b border-gold border-opacity-20">
+                        <button class="faq-question w-full py-6 px-8 text-left font-semibold flex items-center justify-between hover:bg-cream transition-all duration-300 group">
+                            <div class="flex items-center">
+                                <span class="text-gold text-xl mr-4">💎</span>
+                                <span class="text-charcoal group-hover:text-gold transition-colors">Qu'est-ce que Skin Society et en quoi est-ce différent des autres instituts ?</span>
+                            </div>
+                            <i data-feather="plus" class="faq-icon text-gold transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-answer px-8 pb-6 hidden transform origin-top">
+                            <p class="text-charcoal leading-relaxed">Skin Society est votre oasis beauté à Abidjan ✨. Nous offrons une expérience haut de gamme où bien-être, esthétique moderne et technologies innovantes se rencontrent pour sublimer votre beauté.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 2 -->
+                    <div class="border-b border-gold border-opacity-20">
+                        <button class="faq-question w-full py-6 px-8 text-left font-semibold flex items-center justify-between hover:bg-cream transition-all duration-300 group">
+                            <div class="flex items-center">
+                                <span class="text-gold text-xl mr-4">✨</span>
+                                <span class="text-charcoal group-hover:text-gold transition-colors">Quels types de soins et services proposez-vous ?</span>
+                            </div>
+                            <i data-feather="plus" class="faq-icon text-gold transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-answer px-8 pb-6 hidden transform origin-top">
+                            <p class="text-charcoal leading-relaxed">Nous proposons une gamme complète de soins esthétiques : soins du visage, cryothérapie, massages relaxants et réparateurs, ainsi que des rituels beauté personnalisés adaptés à vos besoins.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 3 -->
+                    <div class="border-b border-gold border-opacity-20">
+                        <button class="faq-question w-full py-6 px-8 text-left font-semibold flex items-center justify-between hover:bg-cream transition-all duration-300 group">
+                            <div class="flex items-center">
+                                <span class="text-gold text-xl mr-4">📍</span>
+                                <span class="text-charcoal group-hover:text-gold transition-colors">Où se situe l'institut et comment puis-je prendre rendez-vous ?</span>
+                            </div>
+                            <i data-feather="plus" class="faq-icon text-gold transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-answer px-8 pb-6 hidden transform origin-top">
+                            <p class="text-charcoal leading-relaxed">Nous sommes situés à Cocody Rond Point Ado, route CDCI, Abidjan.<br>Vous pouvez réserver facilement par téléphone au 07 17 18 60 ou directement via notre formulaire de contact en ligne.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 4 -->
+                    <div class="border-b border-gold border-opacity-20">
+                        <button class="faq-question w-full py-6 px-8 text-left font-semibold flex items-center justify-between hover:bg-cream transition-all duration-300 group">
+                            <div class="flex items-center">
+                                <span class="text-gold text-xl mr-4">💰</span>
+                                <span class="text-charcoal group-hover:text-gold transition-colors">Combien coûtent vos soins et sont-ils adaptés à mes besoins ?</span>
+                            </div>
+                            <i data-feather="plus" class="faq-icon text-gold transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-answer px-8 pb-6 hidden transform origin-top">
+                            <p class="text-charcoal leading-relaxed">Nos tarifs varient selon le type de soin choisi. Nous proposons des forfaits personnalisés afin que chaque client bénéficie d'un service adapté à ses attentes et à son budget.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 5 -->
+                    <div>
+                        <button class="faq-question w-full py-6 px-8 text-left font-semibold flex items-center justify-between hover:bg-cream transition-all duration-300 group">
+                            <div class="flex items-center">
+                                <span class="text-gold text-xl mr-4">✅</span>
+                                <span class="text-charcoal group-hover:text-gold transition-colors">Puis-je vous faire confiance ?</span>
+                            </div>
+                            <i data-feather="plus" class="faq-icon text-gold transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-answer px-8 pb-6 hidden transform origin-top">
+                            <p class="text-charcoal leading-relaxed">Absolument ✅ Nos clientes et clients témoignent de leur satisfaction à travers des avis positifs et fidèles. Découvrez leurs expériences dans notre section Témoignages et sur notre page Facebook officielle.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">Prenez rendez-vous dès aujourd'hui</h2>
+            <div class="gold-divider w-24 mx-auto mb-12"></div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-bold mb-6">Nos Coordonnées</h3>
+                    
+                    <div class="flex items-start mb-6">
+                        <div class="bg-gold p-3 rounded-full mr-4 text-white">
+                            <i data-feather="map-pin"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold">Adresse</p>
+                            <p>Cocody Rond Point Ado, route CDCI</p>
+                            <p>Abidjan, Côte d'Ivoire</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start mb-6">
+                        <div class="bg-gold p-3 rounded-full mr-4 text-white">
+                            <i data-feather="phone"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold">Téléphone</p>
+                            <p>07 17 18 60</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start mb-6">
+                        <div class="bg-gold p-3 rounded-full mr-4 text-white">
+                            <i data-feather="clock"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold">Horaires</p>
+                            <p>Lundi - Samedi: 9h - 19h</p>
+                            <p>Dimanche: Fermé</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="font-semibold mb-4">Suivez-nous</h4>
+                        <a href="https://www.facebook.com/SkinSocietyOfficiel" target="_blank" class="inline-flex items-center justify-center w-10 h-10 bg-charcoal rounded-full text-white mr-2 hover:bg-gold transition-colors">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="inline-flex items-center justify-center w-10 h-10 bg-charcoal rounded-full text-white mr-2 hover:bg-gold transition-colors">
+                            <i data-feather="instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <form class="bg-cream p-8 rounded-xl shadow-md">
+                        <div class="mb-4">
+                            <label class="block text-charcoal mb-2" for="name">Nom complet</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-sand rounded-lg focus:outline-none focus:ring-2 focus:ring-gold">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label class="block text-charcoal mb-2" for="email">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-sand rounded-lg focus:outline-none focus:ring-2 focus:ring-gold">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label class="block text-charcoal mb-2" for="phone">Téléphone</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-2 border border-sand rounded-lg focus:outline-none focus:ring-2 focus:ring-gold">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label class="block text-charcoal mb-2" for="service">Service souhaité</label>
+                            <select id="service" class="w-full px-4 py-2 border border-sand rounded-lg focus:outline-none focus:ring-2 focus:ring-gold">
+                                <option value="">Sélectionnez un service</option>
+                                <optgroup label="🌸 Soins Esthétiques">
+                                    <option value="skin-glow">Skin Glow - 45 000 F CFA</option>
+                                    <option value="anti-age">Anti-âge - 55 000 F CFA</option>
+                                    <option value="hydrafacial">HydraFacial - 50 000 F CFA</option>
+                                    <option value="oxygeno">Oxygeno - 65 000 F CFA</option>
+                                    <option value="microneedling-rf">Microneedling RF - 70 000 F CFA</option>
+                                    <option value="pink-traitement">Pink Traitement - 100 000 F CFA</option>
+                                    <option value="co2-visage">CO2 Carboxy Visage - 65 000 F CFA</option>
+                                    <option value="soin-acne">Soin Acnénique - 65 000 F CFA</option>
+                                    <option value="microneedling-classique">Microneedling classique - 60 000 F CFA</option>
+                                    <option value="skin-booster">Skin Booster - 85 000 F CFA</option>
+                                </optgroup>
+                                <optgroup label="💅 Onglerie">
+                                    <option value="manicure">Manicure - 7 500 F CFA</option>
+                                    <option value="pedicure">Pedicure - 7 500 F CFA</option>
+                                    <option value="nettoyage">Nettoyage simple - 2 500 F CFA</option>
+                                    <option value="permanent">Permanent simple - 10 000 F CFA</option>
+                                    <option value="chablon">Chablon/Fibre/Capsule/Gel - 25 000 - 35 000 F CFA</option>
+                                </optgroup>
+                                <optgroup label="💆 Massages">
+                                    <option value="drainage">Drainage lymphatique - 85 000 F CFA</option>
+                                    <option value="decontractant">Décontractant - 55 000 F CFA</option>
+                                    <option value="tonifiant">Tonifiant - 65 000 F CFA</option>
+                                    <option value="relaxant">Relaxant - 50 000 F CFA</option>
+                                    <option value="circulatoire">Circulatoire - 65 000 F CFA</option>
+                                    <option value="drainant">Drainant - 50 000 F CFA</option>
+                                    <option value="gommage">Gommage corps - 25 000 F CFA</option>
+                                    <option value="maderotherapie">Maderothérapie - 70 000 F CFA</option>
+                                </optgroup>
+                                <optgroup label="🧊 Machines">
+                                    <option value="cryolipolyse">Cryolipolyse - 110 000 F CFA</option>
+                                    <option value="ems">EMS - 85 000 F CFA</option>
+                                    <option value="velashape">Velashape - 55 000 F CFA</option>
+                                    <option value="enveloppe">Enveloppe chauffante - 40 000 F CFA</option>
+                                    <option value="head-spa">Japanese Head Spa - 55 000 F CFA</option>
+                                    <option value="co2-corps">CO2 Carboxy corps - 100 000 F CFA</option>
+                                </optgroup>
+                                <optgroup label="🔥 Épilation Laser">
+                                    <option value="corps-complet">Corps complet - 130 000 F CFA</option>
+                                    <option value="jambes">Jambes entières - 50 000 F CFA</option>
+                                    <option value="dos">Dos complet - 40 000 F CFA</option>
+                                    <option value="bras">Bras entier - 35 000 F CFA</option>
+                                    <option value="visage">Visage entier - 35 000 F CFA</option>
+                                    <option value="demi-jambes">Demi-jambes - 30 000 F CFA</option>
+                                    <option value="demi-bras">Demi-bras - 30 000 F CFA</option>
+                                    <option value="maillot-classique">Maillot classique - 30 000 F CFA</option>
+                                    <option value="maillot-echancré">Maillot échancré - 35 000 F CFA</option>
+                                    <option value="maillot-integral">Maillot intégral - 50 000 F CFA</option>
+                                </optgroup>
+                                <option value="autre">Autre service</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-charcoal mb-2" for="message">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-sand rounded-lg focus:outline-none focus:ring-2 focus:ring-gold"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="bg-gold text-white px-6 py-3 rounded-full font-semibold hover:bg-opacity-90 transition-all w-full">Envoyer la demande</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Vidéos Skin Society -->
+    <section id="videos" class="py-20 bg-sand">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-6" data-aos="fade-up">Découvrez Skin Society en Vidéos ✨</h2>
+            <div class="gold-divider w-24 mx-auto mb-12"></div>
+            <div class="grid md:grid-cols-3 sm:grid-cols-2 gap-8">
+                <!-- Vidéo 1 -->
+                <div class="group relative rounded-2xl overflow-hidden shadow-xl bg-white" data-aos="zoom-in">
+                    <div class="overflow-hidden">
+                        <video src="video/video1.mp4" controls class="w-full h-56 object-cover rounded-xl shadow transition-transform duration-300 group-hover:scale-105"></video>
+                    </div>
+                    <div class="p-5 text-center">
+                        <h3 class="font-semibold text-lg mb-2 text-gold">Présentation de l’institut</h3>
+                        <p class="text-charcoal text-sm">Découvrez l’ambiance premium, l’équipe et le lieu Skin Society.</p>
+                    </div>
+                </div>
+                <!-- Vidéo 2 -->
+                <div class="group relative rounded-2xl overflow-hidden shadow-xl bg-white" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="overflow-hidden">
+                        <video src="video/video2.mp4" controls class="w-full h-56 object-cover rounded-xl shadow transition-transform duration-300 group-hover:scale-105"></video>
+                    </div>
+                    <div class="p-5 text-center">
+                        <h3 class="font-semibold text-lg mb-2 text-gold">Démonstration Soin Visage</h3>
+                        <p class="text-charcoal text-sm">Voyez un soin HydraFacial ou Microneedling en action.</p>
+                    </div>
+                </div>
+                <!-- Vidéo 3 -->
+                <div class="group relative rounded-2xl overflow-hidden shadow-xl bg-white" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="overflow-hidden">
+                        <video src="video/video1.mp4" controls class="w-full h-56 object-cover rounded-xl shadow transition-transform duration-300 group-hover:scale-105"></video>
+                    </div>
+                    <div class="p-5 text-center">
+                        <h3 class="font-semibold text-lg mb-2 text-gold">Témoignage Client</h3>
+                        <p class="text-charcoal text-sm">Avant/Après ou retour d’expérience authentique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal Vidéo -->
+        <div id="video-modal" class="fixed inset-0 bg-black bg-opacity-70 z-50 flex items-center justify-center hidden transition-opacity duration-300">
+            <div class="relative bg-white rounded-2xl shadow-2xl max-w-2xl w-full mx-4 overflow-hidden" style="animation: fadeInUp 0.5s;">
+                <button id="close-video-modal" class="absolute top-3 right-3 bg-gold text-white rounded-full w-10 h-10 flex items-center justify-center text-2xl hover:bg-sage transition-colors z-10">&times;</button>
+                <div class="aspect-w-16 aspect-h-9 w-full">
+                    <iframe id="video-iframe"
+    src=""
+    allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen
+    class="w-full h-80 rounded-b-2xl"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Avant/Après Skin Society -->
+    <section id="avant-apres" class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-6" data-aos="fade-up">Avant / Après ✨</h2>
+            <div class="gold-divider w-24 mx-auto mb-12"></div>
+                        <div class="relative max-w-3xl mx-auto" data-aos="zoom-in">
+                            <div id="avant-apres-slider" class="overflow-hidden rounded-2xl shadow-xl w-full">
+                                <div class="avant-apres-track flex transition-transform duration-700 w-full" style="width:100%;">
+                                    <!-- Slide 1 -->
+                                    <div class="avant-apres-slide flex-shrink-0 flex flex-row items-center bg-cream w-full" style="min-width:100%;max-width:100%;">
+                    <div class="w-1/2 h-64 md:h-80 flex items-center justify-center bg-gray-100 rounded-l-2xl overflow-hidden">
+                        <img src="img/avant1.jpg" alt="Avant Microneedling" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="w-1/2 h-64 md:h-80 flex items-center justify-center bg-gray-100 rounded-r-2xl overflow-hidden">
+                        <img src="img/apres1.jpg" alt="Après Microneedling" class="w-full h-full object-cover" />
+                    </div>
+                                    </div>
+                                    <!-- Slide 2 -->
+                                    <div class="avant-apres-slide flex-shrink-0 flex flex-row items-center bg-cream w-full" style="min-width:100%;max-width:100%;">
+                    <div class="w-1/2 h-64 md:h-80 flex items-center justify-center bg-gray-100 rounded-l-2xl overflow-hidden">
+                        <img src="img/avant2.jpg" alt="Avant Laser" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="w-1/2 h-64 md:h-80 flex items-center justify-center bg-gray-100 rounded-r-2xl overflow-hidden">
+                        <img src="img/apres2.jpg" alt="Après Laser" class="w-full h-full object-cover" />
+                    </div>
+                                    </div>
+                                    <!-- Slide 3 -->
+                                    <div class="avant-apres-slide flex-shrink-0 flex flex-row items-center bg-cream w-full" style="min-width:100%;max-width:100%;">
+                    <div class="w-1/2 h-64 md:h-80 flex items-center justify-center bg-gray-100 rounded-l-2xl overflow-hidden">
+                        <img src="img/avant3.jpg" alt="Avant Cryo" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="w-1/2 h-64 md:h-80 flex items-center justify-center bg-gray-100 rounded-r-2xl overflow-hidden">
+                        <img src="img/apres3.jpg" alt="Après Cryo" class="w-full h-full object-cover" />
+                    </div>
+                                    </div>
+                                </div>
+                                <!-- Contrôles slider -->
+<script>
+// Slider Avant/Après Skin Society
+const track = document.querySelector('.avant-apres-track');
+const slides = document.querySelectorAll('.avant-apres-slide');
+const prevBtn = document.getElementById('avant-apres-prev');
+const nextBtn = document.getElementById('avant-apres-next');
+const dots = document.querySelectorAll('#avant-apres-dots button');
+let current = 0;
+let interval = null;
+
+function goToSlide(idx) {
+    current = (idx + slides.length) % slides.length;
+    track.style.transform = `translateX(-${current * 100}%)`;
+    dots.forEach((d, i) => d.style.opacity = i === current ? '0.8' : '0.4');
+}
+function nextSlide() { goToSlide(current + 1); }
+function prevSlide() { goToSlide(current - 1); }
+nextBtn.onclick = nextSlide;
+prevBtn.onclick = prevSlide;
+dots.forEach((d, i) => d.onclick = () => goToSlide(i));
+function startAuto() { interval = setInterval(nextSlide, 4000); }
+function stopAuto() { clearInterval(interval); }
+track.onmouseenter = stopAuto;
+track.onmouseleave = startAuto;
+startAuto();
+goToSlide(0);
+</script>
+                                <button id="avant-apres-prev" type="button" class="absolute left-0 top-1/2 -translate-y-1/2 bg-gold text-white rounded-full w-10 h-10 flex items-center justify-center shadow-lg hover:bg-sage transition-colors z-10">&#60;</button>
+                                <button id="avant-apres-next" type="button" class="absolute right-0 top-1/2 -translate-y-1/2 bg-gold text-white rounded-full w-10 h-10 flex items-center justify-center shadow-lg hover:bg-sage transition-colors z-10">&#62;</button>
+                            </div>
+                            <div class="flex justify-center mt-6 space-x-2" id="avant-apres-dots">
+                                <button class="avant-apres-dot w-3 h-3 rounded-full bg-gold opacity-80"></button>
+                                <button class="avant-apres-dot w-3 h-3 rounded-full bg-gold opacity-40"></button>
+                                <button class="avant-apres-dot w-3 h-3 rounded-full bg-gold opacity-40"></button>
+
+<script>
+// Slider Avant/Après Skin Society - 100% responsive et fonctionnel
+document.addEventListener('DOMContentLoaded', function() {
+    const track = document.querySelector('.avant-apres-track');
+    const slides = Array.from(document.querySelectorAll('.avant-apres-slide'));
+    const prevBtn = document.getElementById('avant-apres-prev');
+    const nextBtn = document.getElementById('avant-apres-next');
+    const dots = Array.from(document.querySelectorAll('.avant-apres-dot'));
+    let current = 0;
+    let interval = null;
+
+        function updateSlider() {
+            const container = document.getElementById('avant-apres-slider');
+            const slideWidth = container.offsetWidth;
+            slides.forEach(slide => {
+                slide.style.minWidth = slide.style.maxWidth = slideWidth + 'px';
+            });
+            track.style.transform = `translateX(-${current * slideWidth}px)`;
+            dots.forEach((d, i) => d.style.opacity = i === current ? '0.8' : '0.4');
+        }
+    function goToSlide(idx) {
+        current = (idx + slides.length) % slides.length;
+        updateSlider();
+    }
+    function nextSlide() { goToSlide(current + 1); }
+    function prevSlide() { goToSlide(current - 1); }
+    nextBtn.onclick = nextSlide;
+    prevBtn.onclick = prevSlide;
+    dots.forEach((d, i) => d.onclick = () => goToSlide(i));
+    function startAuto() { interval = setInterval(nextSlide, 4000); }
+    function stopAuto() { clearInterval(interval); }
+    track.addEventListener('mouseenter', stopAuto);
+    track.addEventListener('mouseleave', startAuto);
+    window.addEventListener('resize', updateSlider);
+    startAuto();
+    updateSlider();
+});
+</script>
+                            </div>
+                        </div>
+        </div>
+    </section>
+
+        <!-- Footer professionnel -->
+        <footer class="bg-[#232323] text-white pt-12 pb-6 mt-16 border-t border-gold/30">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="grid md:grid-cols-4 gap-10 mb-8">
+                    <!-- Logo & Présentation -->
+                    <div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <div style="width:40px;height:40px;min-width:40px;min-height:40px;max-width:40px;max-height:40px;border-radius:50%;overflow:hidden;border:2px solid #D4AF37;box-shadow:0 2px 8px rgba(0,0,0,0.04);display:flex;align-items:center;justify-content:center;background:#fff;">
+                                <img src="img/logo.jpg" alt="Logo Skin Society" style="width:100%;height:100%;object-fit:cover;display:block;" />
+                            </div>
+                            <span class="text-2xl font-bold text-gold">Skin Society</span>
+                        </div>
+                        <p class="text-sm mb-3">Votre institut de beauté et bien-être à Abidjan. Excellence, innovation et bienveillance pour sublimer votre beauté naturelle.</p>
+                        <div class="flex gap-3 mt-4">
+                            <a href="https://www.facebook.com/SkinSocietyOfficiel" target="_blank" class="w-9 h-9 flex items-center justify-center rounded-full bg-white/10 hover:bg-gold transition-colors" title="Facebook"><i data-feather="facebook"></i></a>
+                            <a href="https://www.instagram.com/skinsociety_ci?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="w-9 h-9 flex items-center justify-center rounded-full bg-white/10 hover:bg-gold transition-colors" title="Instagram"><i data-feather="instagram"></i></a>
+                            <a href="https://wa.me/22507171860" target="_blank" class="w-9 h-9 flex items-center justify-center rounded-full bg-white/10 hover:bg-gold transition-colors" title="WhatsApp"><i data-feather="message-circle"></i></a>
+                        </div>
+                    </div>
+                    <!-- Liens rapides -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Liens rapides</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li><a href="#accueil" class="hover:text-gold transition-colors">Accueil</a></li>
+                            <li><a href="#about" class="hover:text-gold transition-colors">À propos</a></li>
+                            <li><a href="#services" class="hover:text-gold transition-colors">Services</a></li>
+                            <li><a href="#faq" class="hover:text-gold transition-colors">FAQ</a></li>
+                            <li><a href="#contact" class="hover:text-gold transition-colors">Contact</a></li>
+                        </ul>
+                    </div>
+                    <!-- Contact -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                        <ul class="text-sm space-y-2">
+                            <li><i data-feather="map-pin" class="inline mr-2 text-gold"></i>Cocody Rond Point Ado, route CDCI</li>
+                            <li>Abidjan, Côte d'Ivoire</li>
+                            <li><i data-feather="phone" class="inline mr-2 text-gold"></i>+225 07 07 17 18 60</li>
+                            <li><i data-feather="mail" class="inline mr-2 text-gold"></i><a href="mailto:contact@skinsociety.ci" class="hover:text-gold">contact@skinsociety.ci</a></li>
+                        </ul>
+                    </div>
+                    <!-- Mentions légales -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Informations</h4>
+                        <ul class="text-sm space-y-2">
+                            <li><a href="#" class="hover:text-gold transition-colors">Mentions légales</a></li>
+                            <li><a href="#" class="hover:text-gold transition-colors">Politique de confidentialité</a></li>
+                            <li><a href="#" class="hover:text-gold transition-colors">CGU</a></li>
+                        </ul>
+                    </div>
+                </div>
+                        <div class="border-t border-gold/20 pt-4 flex flex-col md:flex-row items-center justify-between text-xs text-white">
+                            <span>© 2025 Skin Society. Tous droits réservés. —
+                                <a href="#" onclick="document.getElementById('modal-legal').classList.remove('hidden');return false;" class="underline text-gold hover:text-sage transition">Mentions légales & Politique de confidentialité</a>
+                            </span>
+                            <span>Site réalisé avec passion par Skin Society</span>
+                        </div>
+
+                        <!-- Modal Mentions légales & Politique de confidentialité -->
+                        <div id="modal-legal" class="fixed inset-0 bg-black bg-opacity-60 z-50 hidden flex items-center justify-center">
+                            <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full p-8 relative animate-fadeInUp">
+                                <button onclick="document.getElementById('modal-legal').classList.add('hidden')" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-[#b7c9b7] text-white rounded-full text-lg shadow hover:bg-[#a3bfa3] transition-colors focus:outline-none" title="Fermer">
+                                        <span style="font-size:1.5em;line-height:1;">&times;</span>
+                                </button>
+                                <h3 class="text-2xl font-bold mb-4 text-center">Mentions légales & Politique de confidentialité</h3>
+                                <div class="text-gray-700 text-sm max-h-[60vh] overflow-y-auto">
+                                        <p><b>Éditeur :</b> Skin Society, Cocody Rond Point Ado, route CDCI, Abidjan.<br>
+                                        <b>Contact :</b> contact@skinsociety.ci / 01 23 45 67 89</p>
+                                        <p><b>Hébergement :</b> à compléter selon votre hébergeur.</p>
+                                        <p><b>Protection des données :</b> Les informations collectées via le formulaire de contact sont strictement confidentielles et ne sont jamais transmises à des tiers. Vous disposez d’un droit d’accès, de rectification et de suppression de vos données sur simple demande.</p>
+                                        <p><b>Cookies :</b> Ce site utilise des cookies à des fins de navigation et de statistiques anonymes.</p>
+                                        <p><b>Propriété intellectuelle :</b> Tous les contenus (textes, images, logos) sont la propriété de Skin Society. Toute reproduction est interdite sans autorisation.</p>
+                                        <p><b>Politique de confidentialité :</b> Nous nous engageons à protéger la vie privée de nos utilisateurs. Aucune donnée personnelle n’est cédée à des tiers. Pour toute question, contactez-nous.</p>
+                                </div>
+                            </div>
+                        </div>
+                </footer>
+
+    <!-- Bouton WhatsApp flottant -->
+<a href="https://wa.me/22507171860" 
+   target="_blank" 
+   class="whatsapp-float"
+   style="left: 20px; right: auto;">
+   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+        alt="WhatsApp" 
+        width="40" 
+        height="40">
+</a>
+
+<style>
+.whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    width: 56px;
+    height: 56px;
+    background-color: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+    z-index: 9999;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.whatsapp-float:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.28);
+}
+.whatsapp-float img {
+    display: block;
+    width: 32px;
+    height: 32px;
+    margin: 0;
+}
+</style>
+
+    <script>
+        // Menu burger mobile
+        document.addEventListener('DOMContentLoaded', function() {
+            var burgerBtn = document.getElementById('burger-btn');
+            var mobileMenu = document.getElementById('mobile-menu');
+            if(burgerBtn && mobileMenu) {
+                burgerBtn.onclick = function() {
+                    mobileMenu.classList.remove('hidden');
+                };
+                // Fermer le menu si on clique en dehors
+                mobileMenu.addEventListener('click', function(e) {
+                    if(e.target === mobileMenu) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            }
+        });
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        
+        // Initialize Feather Icons
+        feather.replace();
+        
+        // Premium FAQ functionality
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const answer = button.nextElementSibling;
+                const icon = button.querySelector('.faq-icon');
+                
+                // Close other open FAQs
+                document.querySelectorAll('.faq-answer').forEach(otherAnswer => {
+                    if (otherAnswer !== answer && !otherAnswer.classList.contains('hidden')) {
+                        otherAnswer.classList.add('hidden');
+                        const otherIcon = otherAnswer.previousElementSibling.querySelector('.faq-icon');
+                        otherIcon.classList.remove('rotate-180');
+                        otherIcon.setAttribute('data-feather', 'plus');
+                    }
+                });
+                
+                // Toggle current FAQ
+                answer.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+                
+                // Update icon
+                if (answer.classList.contains('hidden')) {
+                    icon.setAttribute('data-feather', 'plus');
+                } else {
+                    icon.setAttribute('data-feather', 'minus');
+                }
+                feather.replace();
+            });
+        });
+
+                // Service category modals functionality
+                document.querySelectorAll('.service-category-btn').forEach(button => {
+                    button.addEventListener('click', () => {
+                        const category = button.getAttribute('data-category');
+                        // Ouvre la modale correspondante
+                        document.getElementById(`modal-${category}`).classList.remove('hidden');
+                    });
+                });
+
+        // Vidéo popup modal Skin Society (corrigé)
+        document.addEventListener('DOMContentLoaded', function () {
+            const modal = document.getElementById('video-modal');
+            const iframe = document.getElementById('video-iframe');
+            const closeBtn = document.getElementById('close-video-modal');
+            document.querySelectorAll('[data-video]').forEach(btn => {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const url = btn.getAttribute('data-video'); // SANS ?autoplay=1
+                    iframe.src = url;
+                    modal.classList.remove('hidden');
+                    setTimeout(() => { modal.style.opacity = 1; }, 10);
+                });
+            });
+            closeBtn.addEventListener('click', function () {
+                modal.style.opacity = 0;
+                setTimeout(() => {
+                    modal.classList.add('hidden');
+                    iframe.src = '';
+                }, 300);
+            });
+            modal.addEventListener('click', function (e) {
+                if (e.target === modal) {
+                    closeBtn.click();
+                }
+            });
+        });
+
+                // Diaporama Avant/Après Skin Society (slider/carrousel)
+                (function(){
+                    const slider = document.querySelector('#avant_apres_slider .avant-apres-track');
+                    const slides = document.querySelectorAll('#avant_apres_slider .avant-apres-slide');
+                    const dots = document.querySelectorAll('#avant_apres_dots button');
+                    const prevBtn = document.getElementById('avant-apres-prev');
+                    const nextBtn = document.getElementById('avant-apres-next');
+                    let index = 0;
+                    let interval = null;
+
+                    function showSlide(i) {
+                        index = (i + slides.length) % slides.length;
+                        slider.style.transform = `translateX(-${index * 100}%)`;
+                        dots.forEach((d, j) => d.style.opacity = j === index ? '0.8' : '0.4');
+                    }
+
+                    function nextSlide() { showSlide(index + 1); }
+                    function prevSlide() { showSlide(index - 1); }
+
+                    function startAutoSlide() {
+                        stopAutoSlide();
+                        interval = setInterval(nextSlide, 5000);
+                    }
+                    function stopAutoSlide() {
+                        if(interval) clearInterval(interval);
+                    }
+
+                    if (slider && slides.length > 0) {
+                        nextBtn.addEventListener('click', () => { nextSlide(); startAutoSlide(); });
+                        prevBtn.addEventListener('click', () => { prevSlide(); startAutoSlide(); });
+                        dots.forEach((dot, i) => {
+                            dot.addEventListener('click', () => { showSlide(i); startAutoSlide(); });
+                        });
+                        document.getElementById('avant_apres_slider').addEventListener('mouseenter', stopAutoSlide);
+                        document.getElementById('avant_apres_slider').addEventListener('mouseleave', startAutoSlide);
+                        showSlide(0);
+                        startAutoSlide();
+                    }
+                })();
+
+    </script>
+
+    <!-- Section Contact & Coordonnées -->
+    <section id="contact" class="py-20 bg-white border-t border-gold/20">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-center">Contact & Coordonnées</h2>
+            <div class="gold-divider w-24 mx-auto mb-8"></div>
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <span class="bg-gold text-white rounded-full p-2 mr-3"><i data-feather="map-pin"></i></span>
+                        <span class="text-lg">Cocody Rond Point Ado, route CDCI, Abidjan</span>
+                    </div>
+                    <div class="flex items-center mb-4">
+                        <span class="bg-gold text-white rounded-full p-2 mr-3"><i data-feather="phone"></i></span>
+                        <a href="tel:+2250123456789" class="text-lg hover:text-gold transition">01 23 45 67 89</a>
+                    </div>
+                    <div class="flex items-center mb-4">
+                        <span class="bg-gold text-white rounded-full p-2 mr-3"><i data-feather="mail"></i></span>
+                        <a href="mailto:contact@skinsociety.ci" class="text-lg hover:text-gold transition">contact@skinsociety.ci</a>
+                    </div>
+                </div>
+                <div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.2566890255835!2d-3.9716535241286484!3d5.377778694601148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1eda296d972cf%3A0x6e6b85273af8af8e!2sSkinsociety!5e0!3m2!1sfr!2sci!4v1758620726280!5m2!1sfr!2sci" width="100%" height="220" style="border:0;border-radius:1rem;box-shadow:0 2px 12px #0001;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+        <!-- Menu mobile latéral placé à la fin du body pour être au-dessus de tout -->
+        <div id="mobile-menu" class="fixed inset-0 z-[999999] bg-black bg-opacity-40 hidden" style="min-height:100vh;width:100vw;">
+            <div class="absolute top-6 right-0 w-60 max-w-[85vw] bg-white/80 shadow-2xl flex flex-col p-8 animate-fadeInUp z-[999999] overflow-y-auto rounded-l-2xl backdrop-blur" style="height:auto;max-height:90vh;min-height:unset;">
+                <button onclick="document.getElementById('mobile-menu').classList.add('hidden')" class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-[#b7c9b7] text-white rounded-full text-lg shadow hover:bg-[#a3bfa3] transition-colors focus:outline-none" title="Fermer">
+                        <span style="font-size:1.5em;line-height:1;">&times;</span>
+                </button>
+                <a href="#accueil" class="py-3 px-2 text-lg font-semibold text-gold hover:text-sage transition" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Accueil</a>
+                <a href="#about" class="py-3 px-2 text-lg font-semibold text-gold hover:text-sage transition" onclick="document.getElementById('mobile-menu').classList.add('hidden')">À propos</a>
+                <a href="#services" class="py-3 px-2 text-lg font-semibold text-gold hover:text-sage transition" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Services</a>
+                <a href="#faq" class="py-3 px-2 text-lg font-semibold text-gold hover:text-sage transition" onclick="document.getElementById('mobile-menu').classList.add('hidden')">FAQ</a>
+                <a href="#contact" class="py-3 px-2 text-lg font-semibold text-gold hover:text-sage transition" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contact</a>
+                <a href="#contact" class="mt-6 bg-sage text-white px-5 py-2 rounded-full font-semibold shadow hover:bg-gold hover:text-white hover:border-gold hover:scale-105 transition-all text-center" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Réserver</a>
+            </div>
+        </div>
+</html>

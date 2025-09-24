@@ -1,0 +1,411 @@
+/* Boutons principaux : header et hero */
+.btn-reserver-main {
+    background: #b7c9b7 !important; /* vert sage */
+    color: #fff !important;
+    border: 2px solid #b7c9b7 !important;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s, border 0.2s, transform 0.2s;
+}
+.btn-reserver-main:hover, .btn-reserver-main:focus {
+    background: #b48c5a !important; /* or */
+    color: #fff !important;
+    border-color: #b48c5a !important;
+    transform: scale(1.05);
+}
+/* Correction menu mobile toujours au-dessus et jamais masqué */
+#mobile-menu {
+    z-index: 999999 !important;
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    min-height: 100vh !important;
+    height: 100vh !important;
+    background: rgba(0,0,0,0.4) !important;
+}
+#mobile-menu > div {
+    z-index: 999999 !important;
+    position: fixed !important;
+    top: 0 !important;
+    right: 0 !important;
+    width: 90vw !important;
+    max-width: 320px !important;
+    min-height: 100vh !important;
+    height: 100vh !important;
+    background: #fff !important;
+    overflow-y: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    box-shadow: 0 4px 24px rgba(180,140,90,0.10) !important;
+}
+@media (max-width: 700px) {
+    #mobile-menu, #mobile-menu > div {
+        z-index: 999999 !important;
+    }
+}
+/* Fixe la taille de l'image d'accueil (img/font aceuil.jpg) */
+img[src*="font aceuil.jpg"] {
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    min-height: 40px !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+    margin: 0 !important;
+    display: inline-block;
+}
+/* Fixe la taille du logo du header, priorité maximale */
+header img[alt="Logo Skin Society"], header img[alt*="Logo Skin Society, institut de beauté"] {
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    min-height: 40px !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    margin: 0 !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    display: inline-block;
+}
+@media (max-width: 700px) {
+    .grid, .md\:grid-cols-2 {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 0.5rem !important;
+    }
+    .flex.justify-between.items-center.py-3.border-b.border-sand {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 0.1rem !important;
+        padding: 0.5rem 0 !important;
+    }
+    .flex.justify-between.items-center.py-3.border-b.border-sand span {
+        font-size: 1em !important;
+        width: 100% !important;
+        text-align: left !important;
+        display: block !important;
+    }
+    .flex.justify-between.items-center.py-3.border-b.border-sand span:last-child {
+        font-weight: bold !important;
+        color: #b48c5a !important;
+        text-align: right !important;
+        margin-top: 2px !important;
+    }
+}
+/* skin-society.css : Feuille de style principale pour améliorer l'affichage du site Skin Society */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f8f5;
+    color: #222;
+    min-height: 100vh;
+    font-size: 1.08em;
+    letter-spacing: 0.01em;
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+html {
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+
+header {
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    padding: 0;
+    margin-bottom: 24px;
+    z-index: 50;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    padding: 16px 0;
+    background: #f5f5f5;
+    flex-wrap: wrap;
+    font-size: 1.08em;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2d2d2d;
+    font-weight: 500;
+    font-size: 1.1em;
+    transition: color 0.2s;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    color: #b48c5a;
+    background: #f7f1e6;
+}
+
+.banner {
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 24px auto;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+main, .main-content, .container {
+    max-width: 950px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    padding: 40px 32px 32px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    color: #b48c5a;
+    margin-top: 0;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 0.01em;
+}
+
+h2 {
+    font-size: 2em;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.service-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 24px 0 18px 0;
+    flex-wrap: wrap;
+}
+
+.service-tab {
+    background: #fff;
+    border: 2px solid #b48c5a;
+    color: #b48c5a;
+    font-weight: 600;
+    padding: 10px 22px;
+    border-radius: 8px 8px 0 0;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    font-size: 1.08em;
+    box-shadow: 0 2px 8px rgba(180,140,90,0.04);
+    margin-bottom: 0;
+}
+
+.service-tab.active, .service-tab:hover {
+    background: #b48c5a;
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(180,140,90,0.10);
+}
+
+.service-section {
+    width: 100%;
+    padding: 18px 0 8px 0;
+    text-align: center;
+    background: #f8f8f5;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.service-section h3 {
+    color: #b48c5a;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.service-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto 18px auto;
+    max-width: 500px;
+    text-align: left;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.03);
+    padding: 12px 18px;
+}
+
+.service-list li {
+    margin-bottom: 7px;
+    font-size: 1.08em;
+    border-bottom: 1px solid #f2e6d6;
+    padding-bottom: 3px;
+    padding-top: 3px;
+}
+
+.section {
+    margin-bottom: 32px;
+    width: 100%;
+    text-align: center;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    padding: 24px 0;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #e0cfa3;
+    margin: 24px 0;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+img, video, iframe {
+    max-width: 100vw !important;
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 8px;
+    margin: 16px 0;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+@media (max-width: 700px) {
+    html, body {
+        max-width: 100vw !important;
+        overflow-x: hidden !important;
+    }
+    .container, .main-content, main {
+        max-width: 100vw !important;
+        width: 100vw !important;
+        overflow-x: hidden !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+    section, header, footer {
+        max-width: 100vw !important;
+        overflow-x: hidden !important;
+    }
+    .grid, .md\:grid-cols-2, .md\:grid-cols-4 {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 0.5rem !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+    .flex.justify-between.items-center.py-3.border-b.border-sand {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 0.1rem !important;
+        padding: 0.5rem 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+    .flex.justify-between.items-center.py-3.border-b.border-sand span {
+        font-size: 1em !important;
+        width: 100% !important;
+        text-align: left !important;
+        display: block !important;
+        word-break: break-word !important;
+    }
+    .flex.justify-between.items-center.py-3.border-b.border-sand span:last-child {
+        font-weight: bold !important;
+        color: #b48c5a !important;
+        text-align: right !important;
+        margin-top: 2px !important;
+    }
+}
+
+@media (max-width: 900px) {
+    .container, .main-content, main {
+        padding: 10px 2vw;
+        max-width: 100vw;
+        border-radius: 0;
+        box-shadow: none;
+    }
+    nav {
+        gap: 8px;
+        font-size: 0.98em;
+        flex-wrap: wrap;
+        padding: 10px 0;
+    }
+    .banner {
+        max-height: 120px;
+        border-radius: 8px;
+    }
+    .service-tabs {
+        flex-direction: column;
+        gap: 4px;
+    }
+    .section {
+        padding: 10px 0;
+        border-radius: 8px;
+    }
+    h1, h2, h3 {
+        font-size: 1.2em !important;
+    }
+    .grid, .md\:grid-cols-2, .md\:grid-cols-4 {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 18px !important;
+    }
+    .service-category-btn, .testimonial-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 auto 12px auto !important;
+    }
+    .gold-divider {
+        width: 60px !important;
+    }
+    img, iframe {
+        max-width: 100vw !important;
+        height: auto !important;
+        border-radius: 8px !important;
+    }
+    .rounded-2xl, .rounded-3xl, .rounded-xl, .rounded-lg {
+        border-radius: 12px !important;
+    }
+    .py-20 {
+        padding-top: 2.5rem !important;
+        padding-bottom: 2.5rem !important;
+    }
+    .px-6 {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+    .w-8, .h-8 {
+        width: 2.2rem !important;
+        height: 2.2rem !important;
+    }
+    .text-4xl, .text-5xl, .text-3xl, .text-2xl {
+        font-size: 1.3em !important;
+    }
+    .text-lg, .text-xl {
+        font-size: 1em !important;
+    }
+    .py-4, .py-3, .py-6, .py-10 {
+        padding-top: 0.7rem !important;
+        padding-bottom: 0.7rem !important;
+    }
+    .px-8, .px-10 {
+        padding-left: 1.2rem !important;
+        padding-right: 1.2rem !important;
+    }
+    .mb-6, .mb-8, .mb-10, .mb-12, .mb-16 {
+        margin-bottom: 1.2rem !important;
+    }
+    .gap-6, .gap-8, .gap-10, .gap-12, .gap-16, .gap-18 {
+        gap: 1rem !important;
+    }
+}
